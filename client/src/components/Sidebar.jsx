@@ -105,9 +105,9 @@ const Sidebar = () => {
                     return (
 
                         <Link key={item.name} to={item.href} className={` group flex items-center gap-3 px-3 py-2.5 rounded-md text-[13px] font-medium transition-all duration-150 relative ${isActive ? "bg-indigo-500/12 text-indigo-300" : "text-slate-300 hover:text-white hover:bg-white/4"}`}>
-                            
+
                             {isActive && <div className=" absolute left-0 top-1/2 -translate-y-1/2 w-[3px] h-5 rounded-r-full bg-indigo-500" />}
-                            
+
                             <item.icon className={`w-[17px] h-[17px] shrink-0 ${isActive ? "text-indigo-300" : "text-slate-400 group-hover:text-slate-300"}`} />
 
                             <span className=" flex-1"> {item.name} </span>
@@ -128,12 +128,12 @@ const Sidebar = () => {
 
             <div className=" p-3 border-t border-white/6">
 
-            <button onClick={handleLogout} className=" flex items-center gap-3 w-full px-3 py-2.5 rounded-md text-[13px] font-medium text-slate-400 hover:text-rose-400 hover:bg-rose-500/8 transition-all duration-150">
+                <button onClick={handleLogout} className=" flex items-center gap-3 w-full px-3 py-2.5 rounded-md text-[13px] font-medium text-slate-400 hover:text-rose-400 hover:bg-rose-500/8 transition-all duration-150">
 
-                <LogOutIcon className=" w-[17px] h-[17px]"/>
+                    <LogOutIcon className=" w-[17px] h-[17px]" />
 
-                <span>Log out</span>
-            </button>
+                    <span>Log out</span>
+                </button>
 
             </div>
         </>
